@@ -1,0 +1,6 @@
+{
+  "name": "روضتي | Rawdaty",
+  "description": "تطبيق متكامل لمتابعة الحضانة والروضة يشمل الحضور، الواجبات، التسميع القرآني، التقييمات الشهرية، ولوحة المعلمة بتصميم متجاوب.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
